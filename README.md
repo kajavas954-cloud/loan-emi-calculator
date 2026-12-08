@@ -1,16 +1,76 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Loan EMI Calculator
 
-Currently, two official plugins are available:
+A simple and responsive Loan EMI Calculator built using React and Vite. It helps users calculate their monthly loan payments based on the loan amount, annual interest rate, and loan tenure.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Enter loan amount, interest rate, and loan tenure.
+- Calculate monthly EMI.
+- View total interest payable.
+- View total payment amount.
+- Validate user inputs.
+- Supports zero-interest calculations.
+- Responsive layout for different screen sizes.
+- Displays amounts in Indian Rupee format.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- CSS
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## EMI Formula
+
+For loans with an interest rate greater than zero:
+
+EMI = P × R × (1 + R)^N / ((1 + R)^N - 1)
+
+Where:
+- P = Loan amount
+- R = Monthly interest rate
+- N = Loan tenure in months
+
+For a zero-interest loan, EMI = Loan Amount / Number of Months.
+
+## Run Locally
+
+1. Clone the repository:
+
+   `git clone https://github.com/kajavas954-cloud/loan-emi-calculator.git`
+
+2. Open the project folder:
+
+   `cd loan-emi-calculator`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL shown in your terminal.
+
+## Project Structure
+
+```text
+loan-emi-calculator/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## GitHub Repository
+
+https://github.com/kajavas954-cloud/loan-emi-calculator
+
